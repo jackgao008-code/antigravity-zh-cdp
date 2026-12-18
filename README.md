@@ -95,4 +95,7 @@ node core/cdp-injector.js --collect
 
 ## 反馈与支持
 
-使用过程中如遇到新版本界面出现未翻译词条、兼容性问题或改进建议，欢迎在本仓库直接提交 [GitHub Issue](../../issues)。
+使用过程中如遇到新版本界面出现未翻译词条、兼容性问题或改进建议，欢迎通过以下方式反馈：
+
+- 提交 [GitHub Issue](https://github.com/jackgao008-code/antigravity-zh-cdp/issues)
+- 发送邮件至：`jackgao008@gmail.com`
