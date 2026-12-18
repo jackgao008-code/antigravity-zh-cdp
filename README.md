@@ -1,6 +1,10 @@
-# Antigravity 零改包中文启动器（CDP 纯源码版）
+# Google Antigravity 汉化 / 反重力零改包简体中文启动器（CDP 纯源码版）
 
-让官方原版 **Google Antigravity 桌面端** 在**不修改安装包、不破坏官方签名、不影响后续官方自动更新、不驻留系统后台**的前提下，实现主界面简体中文化。
+**Google Antigravity（反重力）桌面端无损中文汉化方案（Zero-patch Chinese Localization）**：让官方原版 Antigravity 在**不修改安装包（不改 `app.asar`）、不破坏官方签名、不影响后续官方自动更新、不驻留系统后台**的前提下，将主界面一键切换为简体中文。
+
+> **快速下载**：
+> - **GitHub Releases（推荐，Mac 建议下 `.tar.gz` 保留执行权限，Win 下 `.zip`）**：[Releases 下载页](https://github.com/jackgao008-code/antigravity-zh-cdp/releases/latest)
+> - **国内网盘直连（夸克网盘，免提取码、Mac/Win 通用单文件包）**：https://pan.quark.cn/s/542a04baad0c
 
 ---
 
