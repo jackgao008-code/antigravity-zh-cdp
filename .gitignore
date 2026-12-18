@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+untranslated.json
+core/untranslated.json
+*.log
+
